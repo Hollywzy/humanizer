@@ -1,0 +1,7 @@
+{
+  "name": "humanizer",
+  "description": "Write and rewrite copy so it reads like a person wrote it. Removes the signs of AI writing and includes a checker script.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["writing", "humanizer", "copywriting", "ai-writing", "content"]
+}

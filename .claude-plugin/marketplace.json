@@ -1,0 +1,11 @@
+{
+  "name": "hollywzy",
+  "owner": { "name": "wyzLEGEND" },
+  "plugins": [
+    {
+      "name": "humanizer",
+      "source": "./",
+      "description": "Write and rewrite copy so it reads like a person wrote it. Removes the signs of AI writing and includes a checker script."
+    }
+  ]
+}
