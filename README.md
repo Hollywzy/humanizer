@@ -1,6 +1,8 @@
 # Humanizer
 
-A Claude Code skill that makes Claude write like a person.
+A skill that makes Claude, and other AI agents, write like a person.
+
+It's built on two sources. The first is Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), the guide its editors rely on to catch AI-generated articles. The second is [StoryScope](https://arxiv.org/abs/2604.03136), a 2026 study from the University of Maryland and Google DeepMind that compared about 10,000 human stories with 50,000 AI versions of the same premises.
 
 Ask Claude for a caption, an email or a landing page and you can usually tell a model wrote it. It says something "stands as a testament" to something else, a tool is "not just a tool, it's a revolution", everything comes in threes and the ending wraps up with a neat lesson. Humanizer teaches Claude to stop doing that, and ships a small checker that flags what slipped through.
 

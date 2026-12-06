@@ -1,6 +1,7 @@
 {
   "name": "hollywzy",
-  "owner": { "name": "wyzLEGEND" },
+  "owner": { "name": "wyzLEGEND", "url": "https://github.com/Hollywzy" },
+  "description": "Claude Code plugins by wyzLEGEND",
   "plugins": [
     {
       "name": "humanizer",

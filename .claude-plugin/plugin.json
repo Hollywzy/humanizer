@@ -1,7 +1,10 @@
 {
   "name": "humanizer",
-  "description": "Write and rewrite copy so it reads like a person wrote it. Removes the signs of AI writing and includes a checker script.",
-  "version": "1.0.0",
+  "description": "Write like a person, not a model. Rules from Wikipedia's Signs of AI writing guide and the University of Maryland and Google DeepMind StoryScope study, plus a checker that flags AI tells in your drafts.",
+  "author": { "name": "wyzLEGEND", "url": "https://github.com/Hollywzy" },
+  "homepage": "https://github.com/Hollywzy/humanizer",
+  "version": "1.0.1",
+  "icon": ".claude-plugin/icon.png",
   "license": "MIT",
   "keywords": ["writing", "humanizer", "copywriting", "ai-writing", "content"]
 }
